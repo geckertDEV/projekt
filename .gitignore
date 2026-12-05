@@ -1,0 +1,11 @@
+# Kompilierte Programme
+a.out
+*.o
+*.exe
+
+# Editor-Dateien
+*.swp
+*~
+.vscode/
+.idea/
+cmake-build-*/
